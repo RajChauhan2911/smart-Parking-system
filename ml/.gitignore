@@ -1,0 +1,10 @@
+.venv/
+extracted/
+processed/
+runs/
+predictions/
+reports/*.txt
+__pycache__/
+*.pyc
+*.pt
+!weights/.gitkeep

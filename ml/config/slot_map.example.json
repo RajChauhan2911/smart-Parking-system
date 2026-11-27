@@ -1,0 +1,16 @@
+{
+  "camera": "raspberry_pi_5_fixed",
+  "image_width": 1920,
+  "image_height": 1080,
+  "notes": "Draw slots that cover the parking space. Copy this file to slot_map.json after you measure coordinates on a real camera frame.",
+  "slots": [
+    {
+      "id": "A1",
+      "xyxy": [120, 400, 380, 720]
+    },
+    {
+      "id": "A2",
+      "xyxy": [400, 400, 660, 720]
+    }
+  ]
+}

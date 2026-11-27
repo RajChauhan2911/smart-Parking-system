@@ -1,0 +1,10 @@
+# Placeholder only. Parking-slot YOLO data is not available yet.
+# Run:  python prepare_dataset.py
+# Then annotate slots with:  python annotate_parking_slots.py --source path\to\images
+path: processed/parking
+train: images/train
+val: images/val
+test: images/test
+names:
+  0: empty
+  1: occupied
