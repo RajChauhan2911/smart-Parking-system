@@ -7,14 +7,14 @@ import ProtectedRoute from "./components/ProtectedRoute";
 import Dashboard from "./pages/Dashboard";
 import FindParking from "./pages/FindParking";
 import ParkingLayout from "./pages/ParkingLayout";
-import Booking from "./pages/booking";
-import MyBookings from "./pages/mybookings";
+import Booking from "./pages/Booking";
+import MyBookings from "./pages/MyBookings";
 import History from "./pages/History";
 import Payments from "./pages/Payments";
 import Notifications from "./pages/Notifications";
 
 import Login from "./pages/login";
-import Register from "./pages/register";
+import Register from "./pages/Register";
 
 const Profile = lazy(() => import("./pages/profile"));
 
