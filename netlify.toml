@@ -1,0 +1,19 @@
+# The deployable site is the Vite + React frontend in /frontend.
+# The Flask backend (/backend) and ML code (/ml) are not part of this build.
+[build]
+  base = "frontend"
+  # Install from the lockfile first (including devDependencies, where Vite
+  # lives) so the build works even when dependencies aren't pre-installed.
+  command = "npm ci --include=dev && npm run build"
+  publish = "dist"
+
+[build.environment]
+  # Vite 8 requires Node ^20.19 || >=22.12
+  NODE_VERSION = "22"
+
+# The app uses client-side routing (BrowserRouter), so serve index.html
+# for deep links like /dashboard or /login instead of returning a 404.
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200
